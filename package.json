@@ -1,6 +1,6 @@
 {
   "name": "lim_rtest2_app",
-  "version": "0.0.20261230144821",
+  "version": "0.0.20261231145926",
   "exports": {
     "node": {
       "import": "./node.mjs",
